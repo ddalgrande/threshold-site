@@ -75,11 +75,11 @@
 <body>
 <header>
   <h1>threshold. Privacy Policy</h1>
-  <p>Effective date: 28 December 2026</p>
+  <p>Effective date: 30 December 2026</p>
 </header>
 <main>
   <div class="highlight">
-    <p><strong>The short version:</strong> threshold. is a calculator. Your salary, tax, and pension data never leaves your device. We show ads via Google AdMob, which collects a device advertising identifier. That is the only data we share with a third party. The web version has no ads and no analytics: see <a href="#web">The web version</a>.</p>
+    <p><strong>The short version:</strong> threshold. is a calculator. The salary, tax and pension figures you enter stay on your device. The mobile app shows ads through Google AdMob, and uses PostHog for usage statistics, Sentry for crash reports and RevenueCat for Pro purchases. The usage statistics include a broad salary range, such as £80,000 to £100,000, but never your exact figures. The web version has no ads and no analytics: see <a href="#web">The web version</a>.</p>
   </div>
 
   <h2>1. Who we are</h2>
@@ -87,24 +87,28 @@
   <p>Contact: <a href="mailto:ddg.freelance@gmail.com">ddg.freelance@gmail.com</a></p>
 
   <h2>2. What data we collect</h2>
-  <p><strong>Data you enter (salary, pension %, student loan plan, etc.):</strong> This data is processed entirely on your device. It is never transmitted to our servers or any third party. We do not have access to it. The one exception is opening a web link that already contains figures: see <a href="#web">The web version</a>.</p>
-  <p><strong>Data collected automatically:</strong></p>
+  <p><strong>Data you enter (salary, pension %, student loan plan, etc.):</strong> The figures are processed on your device. We do not receive them and cannot see them. The mobile app does send a few broad facts based on them, listed under "Usage statistics" below. A web link that already contains figures also works differently: see <a href="#web">The web version</a>.</p>
+  <p><strong>Data collected automatically by the mobile app:</strong></p>
   <ul>
     <li><strong>Device advertising identifier</strong> (IDFA on iOS, GAID on Android): collected by Google AdMob to serve advertisements. You can reset or disable this identifier in your device settings.</li>
-    <li><strong>Basic device information:</strong> device type, operating system version, and app version. Used by AdMob for ad delivery and by us for crash diagnostics.</li>
+    <li><strong>Basic device information:</strong> device type, operating system version, and app version. Used by AdMob for ad delivery, and by us for usage statistics and crash diagnostics.</li>
+    <li><strong>Usage statistics</strong> (PostHog): the screens you open and actions such as finishing setup, sharing a report or buying Pro, linked to a random identifier rather than your name. They include a broad salary range (for example £80,000 to £100,000), whether the 60% tax trap applies, your pension type, whether you use Scottish rates, and whether you entered a pension, benefits, a student loan or children. They never include your exact figures.</li>
+    <li><strong>Approximate location:</strong> PostHog works out an approximate area, such as your town and approximate postcode, from your IP address. We have set it not to store the IP address itself. Sentry works out your country in the same way.</li>
+    <li><strong>Crash and error reports</strong> (Sentry): what went wrong, the steps the app took just before it, some performance timings, your device details and a random identifier. We do not attach screenshots or your figures.</li>
+    <li><strong>Purchases</strong> (RevenueCat): whether you have Pro, which plan, and a random identifier. Apple or Google handles the payment. We never see your card details.</li>
   </ul>
   <p><strong>Data we do NOT collect:</strong></p>
   <ul>
-    <li>Names, email addresses, or any personally identifiable information</li>
-    <li>Salary, tax, or pension figures you enter into the calculator</li>
-    <li>Location data</li>
+    <li>Your name, email address or phone number</li>
+    <li>The exact salary, tax or pension figures you enter into the calculator</li>
+    <li>Precise location, such as GPS</li>
     <li>Contacts, photos, or other device data</li>
   </ul>
 
   <h3 id="web">The web version</h3>
   <p>The web version works differently from the mobile app:</p>
   <ul>
-    <li><strong>No ads, analytics, crash reporting or advertising identifiers.</strong> The sections of this policy about Google AdMob apply to the mobile app only.</li>
+    <li><strong>No ads, analytics, crash reporting or advertising identifiers.</strong> The sections of this policy about Google AdMob, PostHog, Sentry and RevenueCat apply to the mobile app only.</li>
     <li><strong>Your figures stay in your browser.</strong> What you enter is calculated in your browser and saved in its local storage, so it is there when you come back. We cannot see it. To remove it, clear the site data for threshold. in your browser settings.</li>
     <li><strong>Hosting:</strong> the web version is hosted by Cloudflare. Like any web host, Cloudflare processes your IP address and basic request information, such as the page address and browser type, to deliver and protect the site. Cloudflare's privacy policy: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">cloudflare.com/privacypolicy</a></li>
     <li><strong>Links that contain figures:</strong> a link can open the calculator with figures already filled in, for example <code>?salary=60000</code>. Those figures are part of the web address, so they are sent to Cloudflare when the page loads and can stay in your browser history. Figures you type into the calculator are not added to the address.</li>
@@ -113,20 +117,25 @@
   <h2>3. How we use your data</h2>
   <ul>
     <li><strong>Advertising:</strong> We use Google AdMob to display ads within the app. AdMob uses your device advertising identifier to serve relevant advertisements.</li>
-    <li><strong>App improvement:</strong> We may use anonymous, aggregated crash reports to fix bugs and improve the app.</li>
+    <li><strong>App improvement:</strong> We use usage statistics to see which features people use, and crash reports to find and fix faults.</li>
+    <li><strong>Pro purchases:</strong> We use purchase records to unlock Pro and restore it on a new device.</li>
   </ul>
 
   <h2>4. Third-party services</h2>
-  <p>We use the following third-party service:</p>
+  <p>The mobile app uses the following third-party services:</p>
   <ul>
     <li><strong>Google AdMob</strong> (advertising): Google may collect device identifiers, IP address, and interaction data to serve and measure ads. Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+    <li><strong>PostHog</strong> (usage statistics): receives the usage statistics described in section 2 and stores them in the EU. PostHog's privacy policy: <a href="https://posthog.com/privacy" target="_blank" rel="noopener">posthog.com/privacy</a></li>
+    <li><strong>Sentry</strong> (crash reports): receives the crash and error reports described in section 2 and stores them in the EU. Sentry's privacy policy: <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">sentry.io/privacy</a></li>
+    <li><strong>RevenueCat</strong> (purchases): receives the purchase records described in section 2. RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a></li>
   </ul>
   <p>We do not sell your data to any third party.</p>
 
   <h2>5. Legal basis for processing (UK GDPR)</h2>
   <p>Under the UK General Data Protection Regulation (UK GDPR), our legal bases for processing are:</p>
   <ul>
-    <li><strong>Legitimate interest</strong> (Article 6(1)(f)): serving non-personalised advertisements to support a free app, and delivering and protecting the web version.</li>
+    <li><strong>Legitimate interest</strong> (Article 6(1)(f)): serving non-personalised advertisements to support a free app, understanding how the app is used, finding and fixing faults, and delivering and protecting the web version.</li>
+    <li><strong>Contract</strong> (Article 6(1)(b)): unlocking and restoring Pro when you buy it.</li>
     <li><strong>Consent</strong> (Article 6(1)(a)): where required by law (e.g., Apple's App Tracking Transparency), we will ask for your consent before collecting your advertising identifier for personalised ads. You can withdraw consent at any time through your device settings.</li>
   </ul>
 
@@ -140,17 +149,18 @@
     <li><strong>Data portability</strong></li>
     <li><strong>Withdraw consent</strong> at any time</li>
   </ul>
-  <p>Since we do not collect personal data beyond what AdMob gathers automatically, most of these rights are best exercised through your device settings (Settings > Privacy > Advertising on iOS, or Settings > Google > Ads on Android).</p>
-  <p>To exercise any of these rights, contact us at <a href="mailto:ddg.freelance@gmail.com">ddg.freelance@gmail.com</a>.</p>
+  <p>You can control the advertising data through your device settings (Settings > Privacy > Advertising on iOS, or Settings > Google > Ads on Android).</p>
+  <p>For usage statistics, crash reports and purchase records, or to exercise any of these rights, contact us at <a href="mailto:ddg.freelance@gmail.com">ddg.freelance@gmail.com</a>.</p>
 
   <h2>7. Data retention</h2>
-  <p>We do not store any user data on our servers. Data collected by Google AdMob is retained according to Google's data retention policies.</p>
+  <p>We do not run servers that store user data. PostHog, Sentry and RevenueCat keep the data described in section 2 for us, for the periods set by our plans with them. Data collected by Google AdMob is retained according to Google's data retention policies.</p>
 
   <h2>8. Children's privacy</h2>
   <p>threshold. is not directed at children under 13. We do not knowingly collect personal data from children. The app's content (UK tax calculations for high earners) is designed for adult users. If you believe a child has provided us with personal data, please contact us and we will delete it.</p>
 
   <h2>9. International transfers</h2>
   <p>Google AdMob may transfer data outside the UK. Google relies on Standard Contractual Clauses and other approved mechanisms for such transfers. See Google's data transfer policies for details.</p>
+  <p>We store PostHog and Sentry data in the EU. PostHog, Sentry and RevenueCat are US companies, so data may also be handled in the United States. Their data processing terms set out the safeguards for this.</p>
 
   <h2>10. Changes to this policy</h2>
   <p>We may update this privacy policy from time to time. We will notify you of changes by updating the "Effective date" at the top of this page. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
